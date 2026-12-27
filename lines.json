@@ -1,0 +1,127 @@
+{
+ "league": "Isrealis",
+ "season": "2026",
+ "week": 16,
+ "games": [
+  {
+   "id": 78,
+   "locked": false,
+   "final": false,
+   "total": 535.5,
+   "away": {
+    "id": 4,
+    "name": "Netanyahu's Favorite Dispensary",
+    "abbrev": "WEED",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/0e07ac10-920d-11f1-9b94-67d561221a90",
+    "score": 41.1,
+    "ml": 120,
+    "spread": 8.5
+   },
+   "home": {
+    "id": 10,
+    "name": "Bo nix not jewish",
+    "abbrev": "Nix",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/4ee0cc30-d740-11f1-b6c2-5b62248ed017",
+    "score": 10.3,
+    "ml": -145,
+    "spread": -8.5
+   }
+  },
+  {
+   "id": 79,
+   "locked": false,
+   "final": false,
+   "total": 499.5,
+   "away": {
+    "id": 6,
+    "name": "Chip was promised 3k years ago",
+    "abbrev": "CP",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/1a4a66d0-9090-11f1-ba11-258ab190f341",
+    "score": 67.76,
+    "ml": -170,
+    "spread": -13
+   },
+   "home": {
+    "id": 7,
+    "name": "Yamaka instead of a helmet ",
+    "abbrev": "HHT",
+    "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
+    "score": 56.5,
+    "ml": 140,
+    "spread": 13
+   }
+  },
+  {
+   "id": 80,
+   "locked": false,
+   "final": false,
+   "total": 470.5,
+   "away": {
+    "id": 12,
+    "name": "Cj shalom",
+    "abbrev": "BBT",
+    "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
+    "score": 39.98,
+    "ml": 250,
+    "spread": 30.5
+   },
+   "home": {
+    "id": 11,
+    "name": "1st and Frskn",
+    "abbrev": "IDF",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/3550de10-c12c-11f1-a469-5f3d2e2e57e6",
+    "score": 84.44,
+    "ml": -320,
+    "spread": -30.5
+   }
+  },
+  {
+   "id": 81,
+   "locked": false,
+   "final": false,
+   "total": 485.5,
+   "away": {
+    "id": 1,
+    "name": "Fourth and Netanyahu",
+    "abbrev": "FAN",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/de0ad170-87b4-11f1-9098-9b42557a78d2",
+    "score": 55.1,
+    "ml": 100,
+    "spread": 3.5
+   },
+   "home": {
+    "id": 8,
+    "name": "Little Saint James FC",
+    "abbrev": "JEW",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/a5e1ca80-9379-11f1-a6f4-1fb3ad51851a",
+    "score": 40,
+    "ml": -125,
+    "spread": -3.5
+   }
+  },
+  {
+   "id": 82,
+   "locked": false,
+   "final": false,
+   "total": 498.5,
+   "away": {
+    "id": 5,
+    "name": "Shalom Y'all Qaeda ",
+    "abbrev": "SYQ",
+    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/a28dfd00-96d9-11f1-9b94-67d561221a90",
+    "score": 33.9,
+    "ml": 115,
+    "spread": 7.5
+   },
+   "home": {
+    "id": 3,
+    "name": "CPU Team 1",
+    "abbrev": "CPU1",
+    "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+    "score": 34.5,
+    "ml": -140,
+    "spread": -7.5
+   }
+  }
+ ]
+}
