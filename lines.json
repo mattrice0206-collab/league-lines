@@ -5,7 +5,7 @@
  "games": [
   {
    "id": 78,
-   "locked": false,
+   "locked": true,
    "final": false,
    "total": 535.5,
    "away": {
@@ -29,7 +29,7 @@
   },
   {
    "id": 79,
-   "locked": false,
+   "locked": true,
    "final": false,
    "total": 499.5,
    "away": {
@@ -53,7 +53,7 @@
   },
   {
    "id": 80,
-   "locked": false,
+   "locked": true,
    "final": false,
    "total": 470.5,
    "away": {
@@ -77,7 +77,7 @@
   },
   {
    "id": 81,
-   "locked": false,
+   "locked": true,
    "final": false,
    "total": 485.5,
    "away": {
@@ -101,7 +101,7 @@
   },
   {
    "id": 82,
-   "locked": false,
+   "locked": true,
    "final": false,
    "total": 498.5,
    "away": {
