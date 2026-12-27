@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><title>League Lines</title>
+<style>
+body{margin:0;padding:16px;background:#090c13;color:#eef2f8;font:16px system-ui,sans-serif;max-width:600px;margin:auto}
+h1{font-size:22px}.g{background:#171d2a;border-radius:14px;padding:12px;margin-bottom:12px}
+.r{display:grid;grid-template-columns:1fr 62px 62px;gap:8px;align-items:center;padding:6px 0}
+.r img{width:28px;height:28px;border-radius:6px;vertical-align:middle;margin-right:8px}
+.r b{background:#242d40;border-radius:8px;padding:8px 0;text-align:center}small{color:#9aa6ba}
+</style>
+<h1 id="h">League Lines</h1><div id="list">Loading…</div>
+<script>
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),sign=n=>n>0?'+'+n:n===0?'PK':n;
+async function load(){
+  try{
+    const d=await(await fetch('lines.json?'+Date.now())).json();
+    document.getElementById('h').textContent=`${d.league}: week ${d.week} lines`;
+    const row=t=>`<div class="r"><span><img src="${esc(t.logo)}" onerror="this.remove()">${esc(t.name)} <small>${t.score?t.score.toFixed(2):''}</small></span><b>${sign(t.spread)}</b><b>${sign(t.ml)}</b></div>`;
+    document.getElementById('list').innerHTML=d.games.map(g=>`<div class="g"><div class="r"><small>${g.final?'Final':g.locked?'Locked':'Open'}</small><small>Spread</small><small>Money</small></div>${row(g.away)}${row(g.home)}<small>Over/under ${g.total}</small></div>`).join('')||'No games this week.';
+  }catch{document.getElementById('list').textContent='No lines yet. Run the "Update lines" workflow.'}
+}
+load();setInterval(load,60000);
+</script>
