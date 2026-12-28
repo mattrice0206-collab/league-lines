@@ -13,7 +13,7 @@
     "name": "Netanyahu's Favorite Dispensary",
     "abbrev": "WEED",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/0e07ac10-920d-11f1-9b94-67d561221a90",
-    "score": 66.6,
+    "score": 85.5,
     "ml": 120,
     "spread": 8.5
    },
@@ -22,7 +22,7 @@
     "name": "Bo nix not jewish",
     "abbrev": "Nix",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/4ee0cc30-d740-11f1-b6c2-5b62248ed017",
-    "score": 37.9,
+    "score": 61.6,
     "ml": -145,
     "spread": -8.5
    }
@@ -37,7 +37,7 @@
     "name": "Chip was promised 3k years ago",
     "abbrev": "CP",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/1a4a66d0-9090-11f1-ba11-258ab190f341",
-    "score": 99.66,
+    "score": 112.26,
     "ml": -170,
     "spread": -13
    },
@@ -61,7 +61,7 @@
     "name": "Cj shalom",
     "abbrev": "BBT",
     "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
-    "score": 93.18,
+    "score": 122.48,
     "ml": 250,
     "spread": 30.5
    },
@@ -70,7 +70,7 @@
     "name": "1st and Frskn",
     "abbrev": "IDF",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/3550de10-c12c-11f1-a469-5f3d2e2e57e6",
-    "score": 103.34,
+    "score": 118.84,
     "ml": -320,
     "spread": -30.5
    }
@@ -85,7 +85,7 @@
     "name": "Fourth and Netanyahu",
     "abbrev": "FAN",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/de0ad170-87b4-11f1-9098-9b42557a78d2",
-    "score": 55.26,
+    "score": 80.7,
     "ml": 100,
     "spread": 3.5
    },
@@ -94,7 +94,7 @@
     "name": "Little Saint James FC",
     "abbrev": "JEW",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/a5e1ca80-9379-11f1-a6f4-1fb3ad51851a",
-    "score": 65.16,
+    "score": 66.64,
     "ml": -125,
     "spread": -3.5
    }
@@ -109,7 +109,7 @@
     "name": "Shalom Y'all Qaeda ",
     "abbrev": "SYQ",
     "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/a28dfd00-96d9-11f1-9b94-67d561221a90",
-    "score": 47.44,
+    "score": 73.24,
     "ml": 115,
     "spread": 7.5
    },
@@ -118,7 +118,7 @@
     "name": "CPU Team 1",
     "abbrev": "CPU1",
     "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-    "score": 38.6,
+    "score": 41.26,
     "ml": -140,
     "spread": -7.5
    }
